@@ -1,0 +1,3452 @@
+.elementor-820 .elementor-element.elementor-element-87ac87b>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-87ac87b:not(.elementor-motion-effects-element-type-background),
+.elementor-820 .elementor-element.elementor-element-87ac87b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("{{asset('assets/wp-content/uploads/sites/251/2022/03/front-img.jpg')}}");
+    background-position: 0px 40%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-820 .elementor-element.elementor-element-87ac87b>.elementor-background-overlay {
+    background-color: transparent;
+    background-image: linear-gradient(180deg, var( --e-global-color-primary) 0%, var( --e-global-color-4a5d2d4) 100%);
+    opacity: 0.75;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-87ac87b {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 150px 0px 140px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-34e93c6.elementor-column>.elementor-widget-wrap {
+    justify-content: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-34e93c6>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-34e93c6>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-bb11a41 {
+    text-align: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-bb11a41 .elementor-heading-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-62189df-font-family), Sans-serif;
+    font-size: var( --e-global-typography-62189df-font-size);
+    font-weight: var( --e-global-typography-62189df-font-weight);
+    line-height: var( --e-global-typography-62189df-line-height);
+    letter-spacing: var( --e-global-typography-62189df-letter-spacing);
+    word-spacing: var( --e-global-typography-62189df-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-bb11a41>.elementor-widget-container {
+    margin: 0px 0px -10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(8px/2);
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(8px/2);
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(8px/2);
+    margin-left: calc(8px/2);
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-8px/2);
+    margin-left: calc(-8px/2);
+}
+
+body.rtl .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-8px/2);
+}
+
+body:not(.rtl) .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-8px/2);
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-icon i {
+    color: var( --e-global-color-accent);
+    transition: color 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-accent);
+    transition: fill 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>a {
+    font-family: var( --e-global-typography-e93af80-font-family), Sans-serif;
+    font-size: var( --e-global-typography-e93af80-font-size);
+    font-weight: var( --e-global-typography-e93af80-font-weight);
+    line-height: var( --e-global-typography-e93af80-line-height);
+    letter-spacing: var( --e-global-typography-e93af80-letter-spacing);
+    word-spacing: var( --e-global-typography-e93af80-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-text {
+    color: var( --e-global-color-0fdca60);
+    transition: color 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-73a14cc>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-73a14cc {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 100px 0px 100px 0px;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-d939879 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-d939879 .elementor-heading-title {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-79d2839-font-family), Sans-serif;
+    font-size: var( --e-global-typography-79d2839-font-size);
+    font-weight: var( --e-global-typography-79d2839-font-weight);
+    text-transform: var( --e-global-typography-79d2839-text-transform);
+    line-height: var( --e-global-typography-79d2839-line-height);
+    letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+    word-spacing: var( --e-global-typography-79d2839-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-d939879>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-706e9f0 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-706e9f0 .elementor-heading-title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-234b0f1 {
+    text-align: center;
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-234b0f1>.elementor-widget-container {
+    margin: 0% 16% 0% 16%;
+}
+
+.elementor-820 .elementor-element.elementor-element-5a0162c>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5a0162c {
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-5361dc9.elementor-column .elementor-widget-wrap {
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-5361dc9.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated,
+.elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated>.elementor-background-overlay,
+.elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-background-slideshow {
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin: 0px 20px 0px 0px;
+    --e-column-margin-right: 20px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: var( --e-global-color-9a3b117);
+    padding: 30px 20px 20px 30px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-90122d3.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-90122d3.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-90122d3.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: var( --e-global-color-9a3b117);
+    padding: 30px 20px 20px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-color: var( --e-global-color-a0811f7);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-a81b1cd.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-a81b1cd.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-a81b1cd.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-a81b1cd>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-d5a467d.elementor-column .elementor-widget-wrap {
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-d5a467d.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-d5a467d>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin: 0px 10px 0px 10px;
+    --e-column-margin-right: 10px;
+    --e-column-margin-left: 10px;
+}
+
+.elementor-820 .elementor-element.elementor-element-d5a467d>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: var( --e-global-color-9a3b117);
+    padding: 30px 20px 20px 30px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-6235b63.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-6235b63.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-6235b63.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: var( --e-global-color-9a3b117);
+    padding: 30px 20px 20px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-color: var( --e-global-color-a0811f7);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-aa56483.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-aa56483.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-aa56483.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-aa56483>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-578b653.elementor-column .elementor-widget-wrap {
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-578b653.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated,
+.elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated>.elementor-background-overlay,
+.elementor-820 .elementor-element.elementor-element-578b653>.elementor-background-slideshow {
+    border-radius: 5px 5px 5px 5px;
+}
+
+.elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin: 0px 0px 0px 20px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 20px;
+}
+
+.elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 30px 20px 20px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-color: var( --e-global-color-a0811f7);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-24ccbdb.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-24ccbdb.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-24ccbdb.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: left;
+    background-color: var( --e-global-color-9a3b117);
+    padding: 30px 20px 20px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-color: var( --e-global-color-a0811f7);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .jkit-icon-box-wrapper {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-ff4eb10) 20%, var( --e-global-color-secondary) 100%);
+    padding: 0px 20px 50px 30px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .title {
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-49dadb5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    color: var( --e-global-color-secondary);
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    fill: var( --e-global-color-secondary);
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon {
+    color: var( --e-global-color-accent);
+    margin: 0px 0px 25px 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon svg {
+    fill: var( --e-global-color-accent);
+    width: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon {
+    color: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box>.icon svg {
+    fill: var( --e-global-color-ff4eb10);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box>.icon i {
+    font-size: 50px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+    padding: 0px 0px 0px 0px;
+    font-family: var( --e-global-typography-43bd980-font-family), Sans-serif;
+    font-size: var( --e-global-typography-43bd980-font-size);
+    font-weight: var( --e-global-typography-43bd980-font-weight);
+    text-transform: var( --e-global-typography-43bd980-text-transform);
+    line-height: var( --e-global-typography-43bd980-line-height);
+    letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+    word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    font-size: 15px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link svg {
+    width: 15px;
+    fill: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-after a.icon-box-link svg {
+    margin-left: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link i,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button .icon-position-before a.icon-box-link svg {
+    margin-right: 8px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link,
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link i {
+    color: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link svg {
+    fill: var( --e-global-color-7ff44c5);
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box:hover .icon-box-button a.icon-box-link {
+    background-color: #02010100;
+}
+
+.elementor-820 .elementor-element.elementor-element-6b5c2e3>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5b49737>.elementor-container>.elementor-column>.elementor-widget-wrap {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-5b49737:not(.elementor-motion-effects-element-type-background),
+.elementor-820 .elementor-element.elementor-element-5b49737>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F9F9F9;
+}
+
+.elementor-820 .elementor-element.elementor-element-5b49737 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5b49737>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-97bd0cb.elementor-column .elementor-widget-wrap {
+    align-items: flex-end;
+}
+
+.elementor-820 .elementor-element.elementor-element-97bd0cb.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.elementor-820 .elementor-element.elementor-element-97bd0cb:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-820 .elementor-element.elementor-element-97bd0cb>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://templatekit.jegtheme.com/justic/wp-content/uploads/sites/251/2022/03/selective-focus-of-lawyer-in-eyeglasses-with-femida-at-workplace-in-office-e1648383672863.jpg");
+    background-position: 17% 0%;
+    background-size: cover;
+}
+
+.elementor-820 .elementor-element.elementor-element-97bd0cb>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-97bd0cb>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-6d28d74 {
+    --spacer-size: 409px;
+}
+
+.elementor-820 .elementor-element.elementor-element-e902622.elementor-column>.elementor-widget-wrap {
+    justify-content: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-e902622>.elementor-element-populated>.elementor-background-overlay {
+    background-color: transparent;
+    background-image: radial-gradient(at top left, var( --e-global-color-secondary) 0%, var( --e-global-color-primary) 100%);
+    opacity: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-e902622>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 13% 13% 13% 13%;
+}
+
+.elementor-820 .elementor-element.elementor-element-e902622>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-a8af4d5 {
+    text-align: left;
+    z-index: 2;
+}
+
+.elementor-820 .elementor-element.elementor-element-a8af4d5 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-a8af4d5>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-b97b1fa {
+    text-align: left;
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar {
+    background-color: #00000000;
+    height: 2px;
+}
+
+.elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar .skill-track {
+    background-color: var( --e-global-color-accent);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar {
+    background-color: #00000000;
+    height: 2px;
+}
+
+.elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar .skill-track {
+    background-color: var( --e-global-color-accent);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar {
+    background-color: #00000000;
+    height: 2px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar .skill-track {
+    background-color: var( --e-global-color-accent);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar {
+    background-color: #00000000;
+    height: 2px;
+}
+
+.elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar .skill-track {
+    background-color: var( --e-global-color-accent);
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-abf36a0 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 100px 10px 0px 10px;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-fb17f03>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-fb17f03>.elementor-container>.elementor-column>.elementor-widget-wrap {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-50cb374 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-50cb374 .elementor-heading-title {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-79d2839-font-family), Sans-serif;
+    font-size: var( --e-global-typography-79d2839-font-size);
+    font-weight: var( --e-global-typography-79d2839-font-weight);
+    text-transform: var( --e-global-typography-79d2839-text-transform);
+    line-height: var( --e-global-typography-79d2839-line-height);
+    letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+    word-spacing: var( --e-global-typography-79d2839-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-50cb374>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-7626145 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-7626145 .elementor-heading-title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-bb1b5f3 {
+    text-align: center;
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-bb1b5f3>.elementor-widget-container {
+    margin: 0% 16% 0% 16%;
+}
+
+.elementor-820 .elementor-element.elementor-element-b1f9b4f {
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-d23089b>.elementor-element-populated {
+    margin: 0px 18px 0px 18px;
+    --e-column-margin-right: 18px;
+    --e-column-margin-left: 18px;
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: center;
+    background-color: var( --e-global-color-0fdca60);
+    padding: 25px 20px 10px 20px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-1869a4f.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-1869a4f.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-1869a4f.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .title {
+    margin: 0px 0px 0px 0px;
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-56dc355-font-family), Sans-serif;
+    font-size: var( --e-global-typography-56dc355-font-size);
+    font-weight: var( --e-global-typography-56dc355-font-weight);
+    line-height: var( --e-global-typography-56dc355-line-height);
+    letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+    word-spacing: var( --e-global-typography-56dc355-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-1869a4f>.elementor-widget-container {
+    margin: -75px 30px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-d35166f>.elementor-element-populated {
+    margin: 0px 18px 0px 18px;
+    --e-column-margin-right: 18px;
+    --e-column-margin-left: 18px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: center;
+    background-color: var( --e-global-color-0fdca60);
+    padding: 25px 20px 10px 20px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-5e1d392.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-5e1d392.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-5e1d392.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .title {
+    margin: 0px 0px 0px 0px;
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-56dc355-font-family), Sans-serif;
+    font-size: var( --e-global-typography-56dc355-font-size);
+    font-weight: var( --e-global-typography-56dc355-font-weight);
+    line-height: var( --e-global-typography-56dc355-line-height);
+    letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+    word-spacing: var( --e-global-typography-56dc355-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5e1d392>.elementor-widget-container {
+    margin: -75px 30px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-33c9aae>.elementor-element-populated {
+    margin: 0px 18px 0px 18px;
+    --e-column-margin-right: 18px;
+    --e-column-margin-left: 18px;
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: center;
+    background-color: var( --e-global-color-0fdca60);
+    padding: 25px 20px 10px 20px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-f12f986.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-f12f986.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-f12f986.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .title {
+    margin: 0px 0px 0px 0px;
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-56dc355-font-family), Sans-serif;
+    font-size: var( --e-global-typography-56dc355-font-size);
+    font-weight: var( --e-global-typography-56dc355-font-weight);
+    line-height: var( --e-global-typography-56dc355-line-height);
+    letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+    word-spacing: var( --e-global-typography-56dc355-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-f12f986>.elementor-widget-container {
+    margin: -75px 30px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-6664aec>.elementor-element-populated {
+    margin: 0px 18px 0px 18px;
+    --e-column-margin-right: 18px;
+    --e-column-margin-left: 18px;
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    text-align: center;
+    background-color: var( --e-global-color-0fdca60);
+    padding: 25px 20px 10px 20px;
+    border-style: solid;
+    border-width: 0px 0px 0px 0px;
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190.jkit-equal-height-enable,
+.elementor-820 .elementor-element.elementor-element-52c1190.jkit-equal-height-enable .elementor-widget-container,
+.elementor-820 .elementor-element.elementor-element-52c1190.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box,
+.elementor-820 .elementor-element.elementor-element-52c1190.jkit-equal-height-enable .jeg-elementor-kit.jkit-icon-box .jkit-icon-box-wrapper {
+    height: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .title {
+    margin: 0px 0px 0px 0px;
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-59e26fa-font-family), Sans-serif;
+    font-size: var( --e-global-typography-59e26fa-font-size);
+    font-weight: var( --e-global-typography-59e26fa-font-weight);
+    line-height: var( --e-global-typography-59e26fa-line-height);
+    letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+    word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-56dc355-font-family), Sans-serif;
+    font-size: var( --e-global-typography-56dc355-font-size);
+    font-weight: var( --e-global-typography-56dc355-font-weight);
+    line-height: var( --e-global-typography-56dc355-line-height);
+    letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+    word-spacing: var( --e-global-typography-56dc355-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .hover-watermark i {
+    font-size: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .hover-watermark svg {
+    width: 100px;
+}
+
+.elementor-820 .elementor-element.elementor-element-52c1190>.elementor-widget-container {
+    margin: -75px 30px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-29da9b3>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-29da9b3:not(.elementor-motion-effects-element-type-background),
+.elementor-820 .elementor-element.elementor-element-29da9b3>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: transparent;
+    background-image: linear-gradient(180deg, var( --e-global-color-secondary) 0%, var( --e-global-color-4a5d2d4) 100%);
+}
+
+.elementor-820 .elementor-element.elementor-element-29da9b3>.elementor-background-overlay {
+    background-image: url("https://templatekit.jegtheme.com/justic/wp-content/uploads/sites/251/2022/03/law-advice-and-legal-services-concept--e1648383525370.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.05;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-820 .elementor-element.elementor-element-29da9b3 .elementor-background-overlay {
+    filter: brightness( 100%) contrast( 100%) saturate( 0%) blur( 0px) hue-rotate( 0deg);
+}
+
+.elementor-820 .elementor-element.elementor-element-29da9b3 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: -20%;
+    margin-bottom: 0%;
+    padding: 26% 0% 7% 0%;
+    z-index: 0;
+}
+
+.elementor-820 .elementor-element.elementor-element-ab0df0c.elementor-column>.elementor-widget-wrap {
+    justify-content: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-b65cec6 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-b65cec6 .elementor-heading-title {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-79d2839-font-family), Sans-serif;
+    font-size: var( --e-global-typography-79d2839-font-size);
+    font-weight: var( --e-global-typography-79d2839-font-weight);
+    text-transform: var( --e-global-typography-79d2839-text-transform);
+    line-height: var( --e-global-typography-79d2839-line-height);
+    letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+    word-spacing: var( --e-global-typography-79d2839-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-b65cec6>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-1ad0e80 {
+    text-align: center;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-1ad0e80 .elementor-heading-title {
+    color: var( --e-global-color-0fdca60);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-951cba7 {
+    text-align: center;
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-951cba7>.elementor-widget-container {
+    padding: 0% 20% 0% 20%;
+}
+
+.elementor-820 .elementor-element.elementor-element-26857f5>.elementor-container {
+    max-width: 1200px;
+}
+
+.elementor-820 .elementor-element.elementor-element-26857f5 {
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-f371488>.elementor-element-populated {
+    margin: 0px 20px 0px 0px;
+    --e-column-margin-right: 20px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-257d4fe:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF2B;
+}
+
+.elementor-820 .elementor-element.elementor-element-a24218e:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-bdb49e7.elementor-column>.elementor-widget-wrap {
+    justify-content: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-bdb49e7>.elementor-element-populated {
+    margin: 0px 10px 0px 10px;
+    --e-column-margin-right: 10px;
+    --e-column-margin-left: 10px;
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF2B;
+}
+
+.elementor-820 .elementor-element.elementor-element-4e63b6a:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF2B;
+}
+
+.elementor-820 .elementor-element.elementor-element-5fc4d95:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-3c2b045.elementor-column>.elementor-widget-wrap {
+    justify-content: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-3c2b045>.elementor-element-populated {
+    margin: 0px 0px 0px 20px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 20px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF2B;
+}
+
+.elementor-820 .elementor-element.elementor-element-aaec199:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-title {
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    display: inline;
+    font-family: var( --e-global-typography-ebc8141-font-family), Sans-serif;
+    font-size: var( --e-global-typography-ebc8141-font-size);
+    font-weight: var( --e-global-typography-ebc8141-font-weight);
+    line-height: var( --e-global-typography-ebc8141-line-height);
+    letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+    word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    color: var( --e-global-color-0fdca60);
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-title {
+    margin: 0px 0px 10px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+    color: #FFFFFF36;
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-description {
+    color: var( --e-global-color-49dadb5);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF2B;
+}
+
+.elementor-820 .elementor-element.elementor-element-48c423b:hover .elementor-widget-container {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var( --e-global-color-accent);
+}
+
+.elementor-820 .elementor-element.elementor-element-8c46774>.elementor-container {
+    max-width: 1150px;
+}
+
+.elementor-820 .elementor-element.elementor-element-8c46774>.elementor-container>.elementor-column>.elementor-widget-wrap {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-8c46774 {
+    padding: 100px 0px 100px 0px;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-b92a64a.elementor-column .elementor-widget-wrap {
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-b92a64a.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.elementor-820 .elementor-element.elementor-element-0398fe6 img {
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-0398fe6 {
+    z-index: 0;
+}
+
+.elementor-bc-flex-widget .elementor-820 .elementor-element.elementor-element-bd5f280.elementor-column .elementor-widget-wrap {
+    align-items: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-bd5f280.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-bd5f280>.elementor-element-populated {
+    margin: 0px 50px 0px 0px;
+    --e-column-margin-right: 50px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-3b7abf0 {
+    text-align: left;
+    z-index: 1;
+}
+
+.elementor-820 .elementor-element.elementor-element-3b7abf0 .elementor-heading-title {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-79d2839-font-family), Sans-serif;
+    font-size: var( --e-global-typography-79d2839-font-size);
+    font-weight: var( --e-global-typography-79d2839-font-weight);
+    text-transform: var( --e-global-typography-79d2839-text-transform);
+    line-height: var( --e-global-typography-79d2839-line-height);
+    letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+    word-spacing: var( --e-global-typography-79d2839-word-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-3b7abf0>.elementor-widget-container {
+    margin: 0px 0px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-b7971c6 {
+    text-align: left;
+}
+
+.elementor-820 .elementor-element.elementor-element-b7971c6 .elementor-heading-title {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-secondary-font-family), Sans-serif;
+    font-size: var( --e-global-typography-secondary-font-size);
+    font-weight: var( --e-global-typography-secondary-font-weight);
+    line-height: var( --e-global-typography-secondary-line-height);
+    letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+}
+
+.elementor-820 .elementor-element.elementor-element-b7971c6>.elementor-widget-container {
+    margin: 0px 0px 0px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-9d5e742 {
+    text-align: left;
+    color: var( --e-global-color-text);
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-820 .elementor-element.elementor-element-9d5e742>.elementor-widget-container {
+    margin: 0px 0px 30px 30px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box {
+    background-color: var( --e-global-color-0fdca60);
+    margin: 10px 10px 80px 10px;
+    padding: 40px 30px 40px 30px;
+    border-radius: 0px 0px 0px 0px;
+    box-shadow: 0px 3px 13px 0px rgba(0, 0, 0, 0.1);
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials.style-1 .testimonials-track .testimonial-item .testimonial-box .testimonial-slider::before {
+    border-radius: 0px 0px 0px 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .comment-content p {
+    font-family: var( --e-global-typography-b9bcf54-font-family), Sans-serif;
+    font-size: var( --e-global-typography-b9bcf54-font-size);
+    font-weight: var( --e-global-typography-b9bcf54-font-weight);
+    font-style: var( --e-global-typography-b9bcf54-font-style);
+    line-height: var( --e-global-typography-b9bcf54-line-height);
+    letter-spacing: var( --e-global-typography-b9bcf54-letter-spacing);
+    word-spacing: var( --e-global-typography-b9bcf54-word-spacing);
+    color: var( --e-global-color-text);
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials.quote-override .testimonials-track .testimonial-item .testimonial-box .icon-content {
+    top: 0px;
+    left: 205px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .icon-content {
+    color: #EDEDED;
+    font-size: 81px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .icon-content svg {
+    fill: #EDEDED;
+    width: 81px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-name {
+    color: var( --e-global-color-primary);
+    font-family: var( --e-global-typography-886d4f4-font-family), Sans-serif;
+    font-size: var( --e-global-typography-886d4f4-font-size);
+    font-weight: var( --e-global-typography-886d4f4-font-weight);
+    line-height: var( --e-global-typography-886d4f4-line-height);
+    letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+    word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    margin-bottom: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-des {
+    color: var( --e-global-color-accent);
+    font-family: var( --e-global-typography-56dc355-font-family), Sans-serif;
+    font-size: var( --e-global-typography-56dc355-font-size);
+    font-weight: var( --e-global-typography-56dc355-font-weight);
+    line-height: var( --e-global-typography-56dc355-line-height);
+    letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+    word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    margin-bottom: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-image img {
+    width: 75px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials.style-1 .testimonials-track .testimonial-item .testimonial-box .testimonial-slider .comment-bio {
+    bottom: -80px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .tns-controls button i,
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .tns-controls button svg {
+    opacity: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials:hover .tns-controls button i,
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials:hover .tns-controls button svg {
+    opacity: 100%;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .tns-nav button {
+    margin-left: calc(0px / 2);
+    margin-right: calc(0px / 2);
+    margin-top: 0px;
+    width: 0px;
+    height: 0px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .tns-nav {
+    text-align: center;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1>.elementor-widget-container {
+    margin: -10px 0px 30px -60px;
+}
+
+.elementor-820 .elementor-element.elementor-element-21b0aa1 {
+    z-index: 5;
+}
+
+@media(min-width:768px) {
+    .elementor-820 .elementor-element.elementor-element-97bd0cb {
+        width: 49.838%;
+    }
+    .elementor-820 .elementor-element.elementor-element-e902622 {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-b92a64a {
+        width: 44.531%;
+    }
+    .elementor-820 .elementor-element.elementor-element-bd5f280 {
+        width: 55.469%;
+    }
+}
+
+@media(max-width:1024px) {
+    .elementor-820 .elementor-element.elementor-element-87ac87b:not(.elementor-motion-effects-element-type-background),
+    .elementor-820 .elementor-element.elementor-element-87ac87b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-position: center center;
+    }
+    .elementor-820 .elementor-element.elementor-element-87ac87b {
+        padding: 120px 0px 120px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-34e93c6>.elementor-element-populated {
+        margin: 0px 10px 0px 10px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-bb11a41 .elementor-heading-title {
+        font-size: var( --e-global-typography-62189df-font-size);
+        line-height: var( --e-global-typography-62189df-line-height);
+        letter-spacing: var( --e-global-typography-62189df-letter-spacing);
+        word-spacing: var( --e-global-typography-62189df-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+        padding-bottom: calc(7px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+        margin-top: calc(7px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+        margin-right: calc(7px/2);
+        margin-left: calc(7px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items {
+        margin-right: calc(-7px/2);
+        margin-left: calc(-7px/2);
+    }
+    body.rtl .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        left: calc(-7px/2);
+    }
+    body:not(.rtl) .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        right: calc(-7px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 {
+        --e-icon-list-icon-align: center;
+        --e-icon-list-icon-margin: 0 calc(var(--e-icon-list-icon-size, 1em) * 0.125);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-e93af80-font-size);
+        line-height: var( --e-global-typography-e93af80-line-height);
+        letter-spacing: var( --e-global-typography-e93af80-letter-spacing);
+        word-spacing: var( --e-global-typography-e93af80-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-73a14cc {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 80px 10px 80px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-d939879 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-706e9f0 {
+        text-align: center;
+    }
+    .elementor-820 .elementor-element.elementor-element-706e9f0 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-234b0f1 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-234b0f1>.elementor-widget-container {
+        margin: 0% 5% 0% 5%;
+    }
+    .elementor-820 .elementor-element.elementor-element-5a0162c {
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated {
+        margin: 0px 10px 20px 0px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-d5a467d>.elementor-element-populated {
+        margin: 0px 0px 20px 10px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-578b653.elementor-column>.elementor-widget-wrap {
+        justify-content: space-between;
+    }
+    .elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb {
+        width: var( --container-widget-width, 48.5%);
+        max-width: 48.5%;
+        --container-widget-width: 48.5%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 {
+        width: var( --container-widget-width, 48.5%);
+        max-width: 48.5%;
+        --container-widget-width: 48.5%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-97bd0cb:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+    .elementor-820 .elementor-element.elementor-element-97bd0cb>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-position: 0% 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-6d28d74 {
+        --spacer-size: 530px;
+    }
+    .elementor-820 .elementor-element.elementor-element-e902622>.elementor-element-populated {
+        padding: 50px 50px 50px 50px;
+    }
+    .elementor-820 .elementor-element.elementor-element-a8af4d5 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a8af4d5>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-b97b1fa {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-b97b1fa>.elementor-widget-container {
+        padding: 0% 0% 0% 0%;
+    }
+    .elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-abf36a0 {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 80px 10px 0px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-fb17f03 {
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-50cb374 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-7626145 {
+        text-align: center;
+    }
+    .elementor-820 .elementor-element.elementor-element-7626145 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-bb1b5f3 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-bb1b5f3>.elementor-widget-container {
+        margin: 0% 5% 0% 5%;
+    }
+    .elementor-820 .elementor-element.elementor-element-b1f9b4f {
+        margin-top: 10px;
+        margin-bottom: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-d23089b>.elementor-element-populated {
+        margin: 0px 10px 20px 10px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-d35166f>.elementor-element-populated {
+        margin: 0px 10px 20px 10px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-33c9aae>.elementor-element-populated {
+        margin: 0px 10px 0px 10px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6664aec>.elementor-element-populated {
+        margin: 0px 10px 0px 10px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-29da9b3 {
+        margin-top: -40%;
+        margin-bottom: 0%;
+        padding: 370px 10px 80px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-b65cec6 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-1ad0e80 {
+        text-align: center;
+    }
+    .elementor-820 .elementor-element.elementor-element-1ad0e80 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-951cba7 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-951cba7>.elementor-widget-container {
+        padding: 0% 5% 0% 5%;
+    }
+    .elementor-820 .elementor-element.elementor-element-26857f5 {
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-f371488>.elementor-element-populated {
+        margin: 0px 10px 20px 0px;
+        --e-column-margin-right: 10px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-bdb49e7>.elementor-element-populated {
+        margin: 0px 0px 20px 10px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-3c2b045.elementor-column>.elementor-widget-wrap {
+        justify-content: space-between;
+    }
+    .elementor-820 .elementor-element.elementor-element-3c2b045>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0% 0% 0% 0%;
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 {
+        width: var( --container-widget-width, 48.5%);
+        max-width: 48.5%;
+        --container-widget-width: 48.5%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b {
+        width: var( --container-widget-width, 48.5%);
+        max-width: 48.5%;
+        --container-widget-width: 48.5%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-8c46774 {
+        padding: 80px 10px 80px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-3b7abf0 {
+        text-align: left;
+    }
+    .elementor-820 .elementor-element.elementor-element-3b7abf0 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-3b7abf0>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-b7971c6 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-b7971c6>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-9d5e742 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-9d5e742>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box {
+        margin: 10px 10px 120px 10px;
+        padding: 40px 40px 10px 40px;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .comment-content p {
+        font-size: var( --e-global-typography-b9bcf54-font-size);
+        line-height: var( --e-global-typography-b9bcf54-line-height);
+        letter-spacing: var( --e-global-typography-b9bcf54-letter-spacing);
+        word-spacing: var( --e-global-typography-b9bcf54-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials.quote-override .testimonials-track .testimonial-item .testimonial-box .icon-content {
+        left: 230px;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-name {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-des {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-820 .elementor-element.elementor-element-87ac87b:not(.elementor-motion-effects-element-type-background),
+    .elementor-820 .elementor-element.elementor-element-87ac87b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-position: center center;
+    }
+    .elementor-820 .elementor-element.elementor-element-87ac87b {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 30% 0% 25% 0%;
+    }
+    .elementor-820 .elementor-element.elementor-element-34e93c6>.elementor-element-populated {
+        margin: 0px 5px 0px 5px;
+        --e-column-margin-right: 5px;
+        --e-column-margin-left: 5px;
+    }
+    .elementor-820 .elementor-element.elementor-element-bb11a41 .elementor-heading-title {
+        font-size: var( --e-global-typography-62189df-font-size);
+        line-height: var( --e-global-typography-62189df-line-height);
+        letter-spacing: var( --e-global-typography-62189df-letter-spacing);
+        word-spacing: var( --e-global-typography-62189df-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+        padding-bottom: calc(12px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+        margin-top: calc(12px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+        margin-right: calc(12px/2);
+        margin-left: calc(12px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items {
+        margin-right: calc(-12px/2);
+        margin-left: calc(-12px/2);
+    }
+    body.rtl .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        left: calc(-12px/2);
+    }
+    body:not(.rtl) .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        right: calc(-12px/2);
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 {
+        --e-icon-list-icon-align: left;
+        --e-icon-list-icon-margin: 0 calc(var(--e-icon-list-icon-size, 1em) * 0.25) 0 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-820 .elementor-element.elementor-element-b8c4926 .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-e93af80-font-size);
+        line-height: var( --e-global-typography-e93af80-line-height);
+        letter-spacing: var( --e-global-typography-e93af80-letter-spacing);
+        word-spacing: var( --e-global-typography-e93af80-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-73a14cc {
+        padding: 50px 5px 50px 5px;
+    }
+    .elementor-820 .elementor-element.elementor-element-1fd0039>.elementor-element-populated {
+        padding: 10px 10px 10px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-d939879 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-706e9f0 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-234b0f1 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-234b0f1>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-5a0162c {
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-5361dc9>.elementor-element-populated {
+        margin: 0px 0px 20px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-90122d3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-a81b1cd .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-d5a467d>.elementor-element-populated {
+        margin: 0px 0px 20px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-6235b63 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-aa56483 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-578b653>.elementor-element-populated {
+        margin: 0px 0px 10px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-24ccbdb {
+        width: var( --container-widget-width, 100%);
+        max-width: 100%;
+        --container-widget-width: 100%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 .jeg-elementor-kit.jkit-icon-box .icon-box-button a.icon-box-link {
+        font-size: var( --e-global-typography-43bd980-font-size);
+        line-height: var( --e-global-typography-43bd980-line-height);
+        letter-spacing: var( --e-global-typography-43bd980-letter-spacing);
+        word-spacing: var( --e-global-typography-43bd980-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6b5c2e3 {
+        width: var( --container-widget-width, 100%);
+        max-width: 100%;
+        --container-widget-width: 100%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-97bd0cb:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+    .elementor-820 .elementor-element.elementor-element-97bd0cb>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-position: 0% 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-6d28d74 {
+        --spacer-size: 370px;
+    }
+    .elementor-820 .elementor-element.elementor-element-e902622>.elementor-element-populated {
+        padding: 50px 20px 50px 20px;
+    }
+    .elementor-820 .elementor-element.elementor-element-a8af4d5 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a8af4d5>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-b97b1fa {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-b97b1fa>.elementor-widget-container {
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-c77817a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-ad8d99a .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a184bd9 .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .skill-bar-content .skill-title {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-53b65ab .jeg-elementor-kit.jkit-progress-bar .progress-group .progress-skill-bar .number-percentage {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-abf36a0 {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 80px 5px 0px 5px;
+    }
+    .elementor-820 .elementor-element.elementor-element-4b20f23>.elementor-element-populated {
+        padding: 10px 10px 10px 10px;
+    }
+    .elementor-820 .elementor-element.elementor-element-fb17f03 {
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-0fdda77>.elementor-element-populated {
+        margin: 0px 0px 10px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-50cb374 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-7626145 {
+        text-align: center;
+    }
+    .elementor-820 .elementor-element.elementor-element-7626145 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-bb1b5f3 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-bb1b5f3>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-d23089b>.elementor-element-populated {
+        margin: 0px 0px 15px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-1869a4f .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-d35166f>.elementor-element-populated {
+        margin: 0px 0px 15px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5e1d392 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-33c9aae>.elementor-element-populated {
+        margin: 0px 0px 15px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-f12f986 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-6664aec>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .title {
+        font-size: var( --e-global-typography-59e26fa-font-size);
+        line-height: var( --e-global-typography-59e26fa-line-height);
+        letter-spacing: var( --e-global-typography-59e26fa-letter-spacing);
+        word-spacing: var( --e-global-typography-59e26fa-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-52c1190 .jeg-elementor-kit.jkit-icon-box .icon-box.icon-box-body .icon-box-description {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-29da9b3 {
+        padding: 200px 5px 50px 5px;
+    }
+    .elementor-820 .elementor-element.elementor-element-b65cec6 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-1ad0e80 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-951cba7 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-951cba7>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-f371488>.elementor-element-populated {
+        margin: 0px 0px 20px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-257d4fe .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-a24218e .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-bdb49e7>.elementor-element-populated {
+        margin: 0px 0px 30px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-4e63b6a .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-5fc4d95 .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-3c2b045>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-aaec199 {
+        width: var( --container-widget-width, 100%);
+        max-width: 100%;
+        --container-widget-width: 100%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-title {
+        font-size: var( --e-global-typography-ebc8141-font-size);
+        line-height: var( --e-global-typography-ebc8141-line-height);
+        letter-spacing: var( --e-global-typography-ebc8141-letter-spacing);
+        word-spacing: var( --e-global-typography-ebc8141-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-subtitle {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b .jeg-elementor-kit.jkit-heading .heading-section-description {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-48c423b {
+        width: var( --container-widget-width, 100%);
+        max-width: 100%;
+        --container-widget-width: 100%;
+        --container-widget-flex-grow: 0;
+    }
+    .elementor-820 .elementor-element.elementor-element-8c46774 {
+        padding: 50px 5px 50px 5px;
+    }
+    .elementor-820 .elementor-element.elementor-element-bd5f280>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-3b7abf0 .elementor-heading-title {
+        font-size: var( --e-global-typography-79d2839-font-size);
+        line-height: var( --e-global-typography-79d2839-line-height);
+        letter-spacing: var( --e-global-typography-79d2839-letter-spacing);
+        word-spacing: var( --e-global-typography-79d2839-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-b7971c6 .elementor-heading-title {
+        font-size: var( --e-global-typography-secondary-font-size);
+        line-height: var( --e-global-typography-secondary-line-height);
+        letter-spacing: var( --e-global-typography-secondary-letter-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-9d5e742 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-820 .elementor-element.elementor-element-9d5e742>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .comment-content p {
+        font-size: var( --e-global-typography-b9bcf54-font-size);
+        line-height: var( --e-global-typography-b9bcf54-line-height);
+        letter-spacing: var( --e-global-typography-b9bcf54-letter-spacing);
+        word-spacing: var( --e-global-typography-b9bcf54-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials.quote-override .testimonials-track .testimonial-item .testimonial-box .icon-content {
+        top: 30px;
+        left: 200px;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .icon-content {
+        color: #FFFFFF;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .icon-content svg {
+        fill: #FFFFFF;
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-name {
+        font-size: var( --e-global-typography-886d4f4-font-size);
+        line-height: var( --e-global-typography-886d4f4-line-height);
+        letter-spacing: var( --e-global-typography-886d4f4-letter-spacing);
+        word-spacing: var( --e-global-typography-886d4f4-word-spacing);
+    }
+    .elementor-820 .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track .testimonial-item .testimonial-box .profile-info .profile-des {
+        font-size: var( --e-global-typography-56dc355-font-size);
+        line-height: var( --e-global-typography-56dc355-line-height);
+        letter-spacing: var( --e-global-typography-56dc355-letter-spacing);
+        word-spacing: var( --e-global-typography-56dc355-word-spacing);
+    }
+}
+
+@media(max-width:1024px) and (min-width:768px) {
+    .elementor-820 .elementor-element.elementor-element-34e93c6 {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-5361dc9 {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-d5a467d {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-578b653 {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-97bd0cb {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-e902622 {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-0fdda77 {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-d23089b {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-d35166f {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-33c9aae {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-6664aec {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-f371488 {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-bdb49e7 {
+        width: 50%;
+    }
+    .elementor-820 .elementor-element.elementor-element-3c2b045 {
+        width: 100%;
+    }
+    .elementor-820 .elementor-element.elementor-element-b92a64a {
+        width: 42%;
+    }
+    .elementor-820 .elementor-element.elementor-element-bd5f280 {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1025px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 1025px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item {
+        width: calc(2)
+    }
+}
+
+@media (min-width: 1025px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item:nth-child(n+3) {
+        display: none;
+    }
+}
+
+@media (min-width: 1025px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider):not(:nth-child(2)) {
+        margin-right: 10px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item {
+        width: calc(2)
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item:nth-child(n+3) {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider):not(:nth-child(2)) {
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item {
+        width: calc(1)
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider) .testimonial-item:nth-child(n+2) {
+        display: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-21b0aa1 .jeg-elementor-kit.jkit-testimonials .testimonials-track:not(.tns-slider):not(:nth-child(1)) {
+        margin-right: 10px;
+    }
+}
